@@ -46,10 +46,6 @@ export function UserMenu() {
           </MenuItem>
         </MenuSection>
         <MenuSeparator />
-        <MenuItem>
-          <CommandLineIcon className="size-6" aria-hidden="true" />
-          <MenuLabel>Command Menu</MenuLabel>
-        </MenuItem>
         <MenuSubMenu>
           <MenuItem>
             {resolvedTheme === "light" ? (
